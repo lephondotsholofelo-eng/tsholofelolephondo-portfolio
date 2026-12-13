@@ -11,7 +11,6 @@ const featuredProjects = [
       "IoT-based educational tool developed in collaboration with Pennsylvania State University engineering students. Designed to introduce South African primary school students to STEM concepts through hands-on automated farming technology.",
     technologies: ["IoT", "Python", "Raspberry Pi", "Sensors"],
     github: "https://github.com/VoidMeBro/ENGR-422-Project",
-    live: "#",
     image: null,
   },
   {
@@ -20,7 +19,7 @@ const featuredProjects = [
       "A modern, responsive portfolio website built with Next.js and React. Features smooth animations, dark theme, and optimized performance. Showcases full-stack development capabilities and professional presentation.",
     technologies: ["Next.js", "React", "Tailwind CSS", "TypeScript"],
     github: "https://github.com/lephondotsholofelo-eng/FUTURE_FS_01",
-    live: "https://future-fs-01-rust.vercel.app",
+    live: "https://tsholofelolephondo.online",
     image: null,
   },
 ]
@@ -28,18 +27,23 @@ const featuredProjects = [
 const otherProjects = [
   {
     title: "LeadFlow CRM",
-
     description: "Application built for keeping track of leads, using MySQL to store these leads.",
     technologies: ["React", "MySQL", "Database Design"],
     github: "https://github.com/lephondotsholofelo-eng/FUTURE_FS_02",
-    live: "#",
+    live: "https://future-fs-02-nine-pink.vercel.app/",
   },
   {
     title: "MustardSeed Studio",
     description: "Website for photography business for booking and information gathering",
     technologies: ["React", "CSS"],
     github: "https://github.com/lephondotsholofelo-eng/FUTURE_FS_03",
-    live: "https://future-fs-03-lake-chi.vercel.app",
+    live: "https://mustard-seed-studio.site",
+  },
+  {
+    title: "CivicConnect",
+    description: "Website built as a team of three students for reporting Civil problems within specific municipalties",
+    technologies: ["TypeScript", "Java Tomcat REST API", "PostgreSQL"],
+    github: "https://github.com/rethabileledidi/CivicConnect_Runtime-Terrors",
   },
 ]
 
