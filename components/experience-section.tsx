@@ -2,17 +2,16 @@ import { ExternalLink } from "lucide-react"
 import Link from "next/link"
 
 const experiences = [
-  {
-    period: "April 2026 — May 2026",
-    title: "Full-Stack Web Development Intern",
-    company: "Future Interns",
-    description:
-      "Architecting and deploying responsive web applications for small businesses using MySQL, React and JavaScript. Integrating front-end interfaces with efficient backend logic to ensure seamless user experiences. Building a professional portfolio of production-ready projects focused on scalability and performance.",
-    technologies: ["React", "JavaScript", "MySQL", "Node.js"],
-    link: null,
+    {
+    period: "November 2026 - December 2026",
+    title: "Summer School Graduate",
+    company: "Standard Bank Corporate and Investment Banking",
+    description: "Selected by invitation for Standard Bank CIB's Summer School, an in-office programme introducing students to corporate and investment banking. Worked alongside teams across CIB departments and had direct conversations with senior leaders and recent graduates about how the bank operates. Built and presented a business case asking for a R500 million loan to expand an agritech company into another African country, covering market selection, funding structure, risk and repayment.",
+    technologies: ["Corporate Banking", "Business Strategy", "Financial Proposals", "Presenting", "Networking"],
+    link: "https://lnkd.in/p/dFSZexbv",
   },
   {
-    period: "February 2026 — Present",
+    period: "February 2026 — November 2026",
     title: "Peer Tutor",
     company: "Belgium Campus",
     description:
@@ -20,7 +19,7 @@ const experiences = [
     technologies: ["Teaching", "Mentorship", "Academic Support"],
     link: null,
   },
-
+  
 ]
 
 export function ExperienceSection() {
