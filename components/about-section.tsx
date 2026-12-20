@@ -42,7 +42,7 @@ export function AboutSection() {
     Teaching keeps me sharp. I tutor around 20 students a month in programming,
     databases and linear programming, and I&apos;m Head of Department in the Choir
     Club. Music is a big part of my life, and I write and release my own songs. In
-    December 2026 I spent a week at{" "}
+    December 2026 I spent a week at{" ")
     <span className="text-foreground font-medium">Standard Bank CIB&apos;s Summer School</span>,
     which got me thinking about how technology can help a business grow.
   </p>
