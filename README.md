@@ -1,8 +1,8 @@
-# FUTURE_FS_01
+# TSHOLOFELO LEPHONDO
 
 ## Overview
 
-FUTURE_FS_01 is a personal portfolio website built to showcase my projects, technical skills, and contact information. The application focuses on clean UI design, responsive layout, and professional presentation for potential employers and collaborators.
+tsholofelolephondo.online is a personal portfolio website built to showcase my projects, technical skills, and contact information. The application focuses on clean UI design, responsive layout, and professional presentation for potential employers and collaborators.
 
 ## Tech Stack
 
