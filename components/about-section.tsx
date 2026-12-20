@@ -34,8 +34,9 @@ export function AboutSection() {
               <span className="text-foreground font-medium">Pennsylvania State University</span>.
               It&apos;s a hands-on STEM tool for South African primary schools, and I programmed
               the ESP32. Working across time zones and disciplines taught me more about
-              communication than any course. Outside the classroom I build for real clients
-              too, including LeadFlow CRM and Mustard Seed Studio.
+              communication than any course. Outside the classroom I&apos;ve built Mustard
+              Seed Studio&apos;s website for a real client, and LeadFlow CRM as a personal
+              project.
             </p>
 
             <p className="text-muted-foreground leading-relaxed text-lg">
