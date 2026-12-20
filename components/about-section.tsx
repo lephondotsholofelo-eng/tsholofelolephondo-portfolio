@@ -18,35 +18,35 @@ export function AboutSection() {
           </div>
 
           {/* Content */}
-<div className="lg:col-span-2 space-y-6">
-  <p className="text-muted-foreground leading-relaxed text-lg">
-    I&apos;m a final-year Bachelor of Computing student at{" "}
-    <span className="text-foreground font-medium">Belgium Campus iTversity</span>,
-    specialising in Software Engineering. I&apos;ve kept an average above 70% for
-    three years. I like the parts of software most people avoid: database design,
-    wiring code to hardware, and getting something from &ldquo;works on my
-    machine&rdquo; to actually live.
-  </p>
+          <div className="lg:col-span-2 space-y-6">
+            <p className="text-muted-foreground leading-relaxed text-lg">
+              I&apos;m a final-year Bachelor of Computing student at{" "}
+              <span className="text-foreground font-medium">Belgium Campus iTversity</span>,
+              specialising in Software Engineering. I&apos;ve kept an average above 70% for
+              three years. I like the parts of software most people avoid: database design,
+              wiring code to hardware, and getting something from &ldquo;works on my
+              machine&rdquo; to actually live.
+            </p>
 
-  <p className="text-muted-foreground leading-relaxed text-lg">
-    The project I&apos;m proudest of is the Automated Mini-Smart Farm, which I built
-    with engineering students from{" "}
-    <span className="text-foreground font-medium">Pennsylvania State University</span>.
-    It&apos;s a hands-on STEM tool for South African primary schools, and I programmed
-    the ESP32. Working across time zones and disciplines taught me more about
-    communication than any course. Outside the classroom I build for real clients
-    too, including LeadFlow CRM and Mustard Seed Studio.
-  </p>
+            <p className="text-muted-foreground leading-relaxed text-lg">
+              The project I&apos;m proudest of is the Automated Mini-Smart Farm, which I built
+              with engineering students from{" "}
+              <span className="text-foreground font-medium">Pennsylvania State University</span>.
+              It&apos;s a hands-on STEM tool for South African primary schools, and I programmed
+              the ESP32. Working across time zones and disciplines taught me more about
+              communication than any course. Outside the classroom I build for real clients
+              too, including LeadFlow CRM and Mustard Seed Studio.
+            </p>
 
-  <p className="text-muted-foreground leading-relaxed text-lg">
-    Teaching keeps me sharp. I tutor around 20 students a month in programming,
-    databases and linear programming, and I&apos;m Head of Department in the Choir
-    Club. Music is a big part of my life, and I write and release my own songs. In
-    December 2026 I spent a week at{" ")
-    <span className="text-foreground font-medium">Standard Bank CIB&apos;s Summer School</span>,
-    which got me thinking about how technology can help a business grow.
-  </p>
-</div>
+            <p className="text-muted-foreground leading-relaxed text-lg">
+              Teaching keeps me sharp. I tutor around 20 students a month in programming,
+              databases and linear programming, and I&apos;m Head of Department in the Choir
+              Club. Music is a big part of my life, and I write and release my own songs. In
+              December 2026 I spent a week at{" "}
+              <span className="text-foreground font-medium">Standard Bank CIB&apos;s Summer School</span>,
+              which got me thinking about how technology can help a business grow.
+            </p>
+
             {/* Quick Info Cards */}
             <div className="grid sm:grid-cols-3 gap-4 pt-6">
               <div className="p-4 bg-card rounded-lg border border-border">
@@ -57,12 +57,12 @@ export function AboutSection() {
               <div className="p-4 bg-card rounded-lg border border-border">
                 <GraduationCap size={20} className="text-primary mb-2" />
                 <p className="text-sm text-muted-foreground">Studying</p>
-                <p className="text-foreground font-medium">Bachelor of Computing, Specialising in Software Engineering</p>
+                <p className="text-foreground font-medium">BComp, Software Engineering</p>
               </div>
               <div className="p-4 bg-card rounded-lg border border-border">
                 <Sparkles size={20} className="text-primary mb-2" />
                 <p className="text-sm text-muted-foreground">Focus</p>
-                <p className="text-foreground font-medium">Full-Stack & Cloud</p>
+                <p className="text-foreground font-medium">Full-Stack &amp; Cloud</p>
               </div>
             </div>
           </div>
